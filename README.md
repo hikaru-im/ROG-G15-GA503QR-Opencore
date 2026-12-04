@@ -1,3 +1,24 @@
+# ASUS ROG Zephyrus G15 GA503QR · OpenCore
+
+本仓库维护 ASUS ROG Zephyrus G15 GA503QR（Ryzen 9 5900HS）的 OpenCore 配置。仓库现有 `EFI/` 来自 2024 年。本页记录 macOS Tahoe 的迁移进度，供维护和复核使用。
+
+## macOS Tahoe 迁移进度
+
+| 项目 | 验证状态 |
+| --- | --- |
+| OpenCore 1.0.8 候选配置 | 本地配置通过 `plutil` 和同版本 `ocvalidate`。当前启动 ESP 与候选仍需逐文件比对。 |
+| 内屏息屏唤醒 | 曾在启用独显电源 SSDT 后实机复测通过。当前本地候选关闭了该 SSDT，发布包需重新验证。 |
+| Intel AX210 蓝牙 | 本地候选包含蓝牙 NVRAM 清理条目，重启后的控制器识别和连接仍待核对。 |
+| ROGACPIBridge | 0.2.5 有重启后的加载记录。0.2.6、Fn 键与唤醒行为仍待验收。ROG-Helper 由独立仓库维护。 |
+
+Tahoe EFI 下载包待启动、唤醒和外设验证完成后发布。准备安装配置时，应为目标设备生成自己的 SMBIOS 标识。
+
+## EFI 维护
+
+使用 [EFI 维护流程](Maintenance/EFI-WORKFLOW.md)核对挂载的 ESP，建立修改前快照并审核差异。`make -C Maintenance test` 可在没有挂载 ESP 的情况下运行单元测试。
+
+## 2024 年 EFI 组件记录
+
 Drivers:
     HfsPlus: Apple 固件中专有 HFS 文件系统驱动程序
         - https://github.com/acidanthera/OcBinaryData/blob/master/Drivers/HfsPlus.efi

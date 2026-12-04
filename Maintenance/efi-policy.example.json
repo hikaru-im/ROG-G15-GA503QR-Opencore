@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "machine": "ASUS ROG Zephyrus G15 GA503QR",
+  "project_efi": "EFI",
+  "backup_root": "Backups",
+  "esp_mount": "/Volumes/ESP",
+  "esp_partition_uuid": "00000000-0000-0000-0000-000000000000",
+  "esp_filesystem": "msdos",
+  "opencore_version": "1.0.8",
+  "ocvalidate": "Sources/OpenCorePkg/OpenCore-1.0.8-RELEASE/Utilities/ocvalidate/ocvalidate",
+  "windows_recovery_prefix": "GA503QR-EFI-Recovery",
+  "ignore_names": [".DS_Store"],
+  "ignore_prefixes": ["._"]
+}
