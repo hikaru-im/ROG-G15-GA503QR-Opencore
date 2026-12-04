@@ -19,7 +19,7 @@
 
 ## ROG-Helper
 
-键盘灯、性能档位和风扇控制由独立的 macOS 应用维护。源码仓库目前为私有，需 GitHub 访问权限。[ROG-Helper 仓库](https://github.com/hikaru-im/ROG-Helper)
+键盘灯、性能档位和风扇控制由独立的 macOS 应用维护。源码和构建说明已公开。[ROG-Helper 仓库](https://github.com/hikaru-im/ROG-Helper)
 
 ## 2024 年 EFI 组件记录
 
