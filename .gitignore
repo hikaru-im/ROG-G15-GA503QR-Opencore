@@ -1,0 +1,12 @@
+.DS_Store
+._*
+__pycache__/
+/Archive/
+/Backups/
+/Diagnostics/
+/Saved/
+/Sources/
+/Work/
+/Maintenance/changes/
+/Maintenance/efi-policy.json
+/Maintenance/latest-efi-snapshot.json
